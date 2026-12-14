@@ -9,3 +9,9 @@ string id
 # --margin-dots 8 (8 was always sent until 2026-12-10). Both empty while none is learned for its kind.
 float32[] margin                     # how far each dot is out from its footprint, metres
 geometry_msgs/Point[] margin_points  # where each dot is: Vicon metres, the world frame, z 0 (the floor)
+# The thing itself: its footprint on the floor, which no path may cross. Its corners in order round it
+# (a rectangle: 4 of them, counter-clockwise seen from above, starting at its front left), Vicon metres,
+# the world frame, z 0 (the floor). It is the rectangle SCULPT plans the robot's path round (the thing's
+# size and facing as ros/vicon_scene.py has them: --size, --yaw-offset), so it can stand a little off
+# what `transform` alone would give. Empty from a sender that does not know it.
+geometry_msgs/Point[] footprint
