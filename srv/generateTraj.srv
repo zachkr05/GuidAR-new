@@ -1,3 +1,4 @@
-GuidAR/Goal goal
+GuidAR/Goal goal              # where the robot should go: x, y in Vicon metres
+GuidAR/Boundary[] boundaries  # the boundaries the user has drawn in the app, one per obstacle, 32 spokes each; empty if none
 ---
 trajectory_msgs/JointTrajectory trajectory

@@ -13,6 +13,7 @@ find_package(catkin REQUIRED COMPONENTS
 
 ## Messages
 add_message_files(FILES
+  Boundary.msg
   Goal.msg
   ObstacleListList.msg
   ObstacleList.msg
